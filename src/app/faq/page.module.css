@@ -1,0 +1,16 @@
+.section {
+  padding-block: var(--space-9);
+}
+
+.category {
+  margin-bottom: var(--space-8);
+}
+
+.categoryHeading {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-strong);
+  font-weight: var(--fw-semibold);
+  margin-bottom: var(--space-4);
+}

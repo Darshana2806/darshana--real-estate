@@ -1,0 +1,61 @@
+.section {
+  padding-block: var(--space-9);
+}
+
+.surfaceSection {
+  padding-block: var(--space-9);
+  background: var(--color-surface);
+}
+
+.intro {
+  max-width: 68ch;
+  font-size: var(--fs-md);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-7);
+}
+
+.heading {
+  font-size: var(--fs-2xl);
+  margin-bottom: var(--space-6);
+}
+
+.formGrid {
+  display: grid;
+  gap: var(--space-7);
+  grid-template-columns: 1fr;
+}
+
+.formIntro h2 {
+  font-size: var(--fs-2xl);
+  margin-bottom: var(--space-4);
+}
+
+.formIntro p {
+  color: var(--color-text-secondary);
+  max-width: 48ch;
+  margin-bottom: var(--space-4);
+}
+
+.formCard {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  padding: var(--space-6);
+}
+
+.ctaRow {
+  margin-top: var(--space-7);
+}
+
+.disclaimer {
+  margin-top: var(--space-6);
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  max-width: 68ch;
+}
+
+@media (min-width: 1024px) {
+  .formGrid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}

@@ -1,0 +1,26 @@
+.section {
+  padding-block: var(--space-10);
+  background: var(--color-primary);
+  color: var(--color-secondary);
+  text-align: center;
+}
+
+.heading {
+  font-size: var(--fs-2xl);
+  color: var(--color-secondary);
+  max-width: 24ch;
+  margin-inline: auto;
+}
+
+.text {
+  margin-top: var(--space-4);
+  color: #c4c2b8;
+  max-width: 50ch;
+  margin-inline: auto;
+}
+
+.ctaRow {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-6);
+}

@@ -1,0 +1,88 @@
+:root {
+  /* Color */
+  --color-primary: #171f1a;
+  --color-secondary: #ece0cc;
+  --color-accent: #c9a456;
+  /* Darker gold for text on light backgrounds — the base --color-accent
+     fails WCAG AA as small text on white/surface/secondary; this variant
+     clears 4.5:1 against all three (worst case ~5.4:1 on --color-surface,
+     the darkest of the light backgrounds it's used over). Decorative uses
+     (borders, accent on dark backgrounds) keep --color-accent since those
+     already pass contrast checks. */
+  --color-accent-strong: #6a4f1e;
+  --color-background: #ffffff;
+  --color-surface: #e4d7bd;
+  --color-text-primary: #252824;
+  /* Clears 4.5:1 against all three light backgrounds it's used over
+     (white/surface/secondary) — worst case ~5.4:1 on --color-surface. */
+  --color-text-secondary: #57524a;
+  --color-border: #d6c7a8;
+  --color-white: #ffffff;
+  --color-focus-ring: #4a90d9;
+
+  /* Typography */
+  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-inter), "Inter", -apple-system, sans-serif;
+
+  --fs-xs: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);
+  --fs-sm: clamp(0.875rem, 0.84rem + 0.15vw, 0.9375rem);
+  --fs-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --fs-md: clamp(1.125rem, 1.08rem + 0.25vw, 1.25rem);
+  --fs-lg: clamp(1.375rem, 1.3rem + 0.4vw, 1.625rem);
+  --fs-xl: clamp(1.75rem, 1.6rem + 0.8vw, 2.25rem);
+  --fs-2xl: clamp(2.25rem, 1.9rem + 1.6vw, 3.25rem);
+  --fs-3xl: clamp(2.75rem, 2.2rem + 2.6vw, 4.5rem);
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  --lh-tight: 1.1;
+  --lh-snug: 1.3;
+  --lh-normal: 1.6;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* Layout */
+  --container-max: 1400px;
+  --container-padding: clamp(1.25rem, 4vw, 4rem);
+
+  /* Radii */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgba(32, 37, 34, 0.06);
+  --shadow-md: 0 8px 24px rgba(32, 37, 34, 0.08);
+  --shadow-lg: 0 20px 48px rgba(32, 37, 34, 0.12);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 150ms var(--ease-standard);
+  --transition-base: 280ms var(--ease-out-expo);
+  --transition-slow: 480ms var(--ease-out-expo);
+
+  /* Z-index layers */
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+
+  /* Breakpoints (reference values, used in media queries directly) */
+  --bp-sm: 390px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1920px;
+}

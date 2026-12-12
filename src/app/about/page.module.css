@@ -1,0 +1,57 @@
+.section {
+  padding-block: var(--space-9);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-7);
+  grid-template-columns: 1fr;
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-width: 440px;
+}
+
+.body p {
+  font-size: var(--fs-base);
+  color: var(--color-text-secondary);
+  max-width: 62ch;
+  margin-bottom: var(--space-4);
+}
+
+.heading {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-4);
+}
+
+.cities {
+  margin-top: var(--space-7);
+}
+
+.cityList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.cityChip {
+  border: 1px solid var(--color-border);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--fs-sm);
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+}
+
+.ctaRow {
+  margin-top: var(--space-7);
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 0.75fr 1.25fr;
+  }
+}

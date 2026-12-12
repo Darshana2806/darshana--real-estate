@@ -1,0 +1,10 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

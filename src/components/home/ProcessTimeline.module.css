@@ -1,0 +1,67 @@
+.section {
+  padding-block: var(--space-9);
+  background: var(--color-background);
+}
+
+.header {
+  max-width: 60ch;
+  margin-bottom: var(--space-7);
+}
+
+.eyebrow {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-strong);
+  font-weight: var(--fw-semibold);
+  margin-bottom: var(--space-3);
+}
+
+.heading {
+  font-size: var(--fs-2xl);
+}
+
+.columns {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: 1fr;
+}
+
+.columnTitle {
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.step {
+  display: flex;
+  gap: var(--space-4);
+  align-items: baseline;
+}
+
+.stepNumber {
+  font-family: var(--font-serif);
+  color: var(--color-accent-strong);
+  font-size: var(--fs-md);
+  min-width: 2ch;
+}
+
+.stepText {
+  font-size: var(--fs-sm);
+  color: var(--color-text-primary);
+}
+
+@media (min-width: 1024px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}

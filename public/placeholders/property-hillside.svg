@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sky-hillside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ece0cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-hillside)"/>
+  <circle cx="1020" cy="160" r="70" fill="#c9a456" opacity="0.5"/>
+
+  <!-- rolling hills -->
+  <path d="M0,560 Q300,500 650,560 T1200,540 L1200,900 L0,900 Z" fill="#e4d7bd"/>
+  <path d="M0,620 Q400,570 800,620 T1200,610 L1200,900 L0,900 Z" fill="#d6c7a8"/>
+
+  <!-- house: two-story single family, pitched roof -->
+  <g>
+    <rect x="430" y="460" width="340" height="230" fill="#ffffff" stroke="#171f1a" stroke-width="3"/>
+    <polygon points="410,460 600,330 790,460" fill="#6a4f1e"/>
+    <rect x="580" y="380" width="40" height="60" fill="#171f1a"/>
+    <!-- windows -->
+    <rect x="465" y="500" width="55" height="55" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+    <rect x="680" y="500" width="55" height="55" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+    <rect x="465" y="585" width="55" height="55" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+    <!-- door -->
+    <rect x="575" y="595" width="50" height="95" fill="#6a4f1e"/>
+    <!-- attached garage wing -->
+    <rect x="790" y="540" width="140" height="150" fill="#e4d7bd" stroke="#171f1a" stroke-width="3"/>
+    <polygon points="780,540 860,480 940,540" fill="#6a4f1e"/>
+  </g>
+
+  <!-- tree -->
+  <g>
+    <rect x="315" y="600" width="16" height="90" fill="#6a4f1e"/>
+    <circle cx="323" cy="580" r="55" fill="#c9a456" opacity="0.7"/>
+  </g>
+
+  <rect x="0" y="820" width="1200" height="80" fill="#d6c7a8"/>
+</svg>

@@ -1,0 +1,31 @@
+.section {
+  padding-block: var(--space-9);
+}
+
+.content {
+  max-width: 72ch;
+}
+
+.content h2 {
+  font-size: var(--fs-lg);
+  margin-top: var(--space-7);
+  margin-bottom: var(--space-3);
+}
+
+.content h2:first-child {
+  margin-top: 0;
+}
+
+.content p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.notice {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: var(--space-5);
+  margin-bottom: var(--space-7);
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+}

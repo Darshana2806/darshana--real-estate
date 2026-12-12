@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sky-coastal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e4d7bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-coastal)"/>
+  <circle cx="990" cy="150" r="60" fill="#c9a456" opacity="0.5"/>
+
+  <!-- horizon / ocean hint -->
+  <rect x="0" y="560" width="1200" height="60" fill="#d6c7a8" opacity="0.6"/>
+  <rect x="0" y="620" width="1200" height="280" fill="#ece0cc"/>
+
+  <!-- modern flat-roof house -->
+  <g>
+    <rect x="360" y="470" width="480" height="180" fill="#ffffff" stroke="#171f1a" stroke-width="3"/>
+    <rect x="340" y="450" width="520" height="22" fill="#171f1a"/>
+    <!-- large glass panels -->
+    <rect x="390" y="500" width="150" height="110" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+    <rect x="560" y="500" width="150" height="110" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+    <rect x="730" y="500" width="80" height="110" fill="#6a4f1e"/>
+    <!-- second level box -->
+    <rect x="500" y="360" width="220" height="90" fill="#e4d7bd" stroke="#171f1a" stroke-width="3"/>
+    <rect x="530" y="385" width="60" height="45" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+    <rect x="620" y="385" width="60" height="45" fill="#ece0cc" stroke="#171f1a" stroke-width="2"/>
+  </g>
+
+  <!-- rooftop deck rail -->
+  <rect x="500" y="352" width="220" height="8" fill="#6a4f1e"/>
+
+  <!-- palm tree -->
+  <g>
+    <rect x="915" y="560" width="12" height="100" fill="#6a4f1e"/>
+    <path d="M921,560 Q880,520 850,540" stroke="#c9a456" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M921,560 Q960,510 1000,525" stroke="#c9a456" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M921,560 Q921,505 921,480" stroke="#c9a456" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M921,560 Q890,500 880,470" stroke="#c9a456" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <rect x="0" y="840" width="1200" height="60" fill="#d6c7a8"/>
+</svg>
