@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250">
-  <rect width="1000" height="1250" fill="#F5F2EC"/>
-  <circle cx="500" cy="480" r="200" fill="#E6E1D8"/>
-  <path d="M220 1100 Q500 820 780 1100 L780 1250 L220 1250 Z" fill="#E6E1D8"/>
-  <text x="500" y="1190" font-family="sans-serif" font-size="26" fill="#77766F" text-anchor="middle">Placeholder — Agent Portrait</text>
+  <defs>
+    <linearGradient id="avatar-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171f1a"/>
+      <stop offset="100%" stop-color="#2a3530"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1250" fill="#ece0cc"/>
+  <circle cx="500" cy="625" r="340" fill="url(#avatar-bg)"/>
+  <text x="500" y="690" font-family="Georgia, serif" font-size="280" font-weight="500" fill="#c9a456" text-anchor="middle">PP</text>
 </svg>
