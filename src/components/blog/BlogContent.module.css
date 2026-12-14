@@ -1,0 +1,42 @@
+.block {
+  margin-bottom: var(--space-7);
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-3);
+}
+
+.paragraph {
+  color: var(--color-text-secondary);
+  max-width: 68ch;
+  margin-bottom: var(--space-4);
+}
+
+.paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.mediaWrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--color-surface);
+}
+
+.mediaWrap iframe,
+.mediaWrap video,
+.mediaWrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+}
+
+.caption {
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-2);
+}

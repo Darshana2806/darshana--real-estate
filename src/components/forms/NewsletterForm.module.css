@@ -1,0 +1,87 @@
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-3);
+  flex: 1 1 22rem;
+  max-width: 28rem;
+}
+
+.fieldWrap {
+  flex: 1 1 14rem;
+}
+
+.input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(245, 242, 236, 0.35);
+  border-radius: var(--radius-sm);
+  color: var(--color-secondary);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-sm);
+}
+
+.input::placeholder {
+  color: #9b9a92;
+}
+
+.input:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-color: var(--color-accent);
+}
+
+.inputError {
+  border-color: #d98c6a;
+}
+
+.honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.submitButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-primary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--transition-base), border-color var(--transition-base);
+}
+
+.submitButton:hover:not(:disabled) {
+  background: transparent;
+  color: var(--color-accent);
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.errorText {
+  display: block;
+  margin-top: var(--space-1);
+  font-size: var(--fs-xs);
+  color: #d98c6a;
+}
+
+.statusSuccess {
+  font-size: var(--fs-sm);
+  color: var(--color-accent);
+  max-width: 28rem;
+}

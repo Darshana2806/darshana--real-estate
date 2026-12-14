@@ -11,6 +11,7 @@ export const primaryNav: NavItem[] = [
   { label: "Properties", href: "/properties" },
   { label: "Transactions", href: "/transactions" },
   { label: "Testimonials", href: "/testimonials" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export const utilityNav: NavItem[] = [

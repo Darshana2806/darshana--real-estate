@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { primaryNav, footerLegalNav } from "@/config/navigation";
 import { realtor } from "@/config/realtor";
+import NewsletterForm from "@/components/forms/NewsletterForm";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -8,6 +9,16 @@ export default function Footer() {
 
   return (
     <footer className={styles.footer}>
+      <div className={`container ${styles.newsletterBar}`}>
+        <div className={styles.newsletterCopy}>
+          <p className={styles.newsletterHeading}>Stay Updated</p>
+          <p className={styles.newsletterSupporting}>
+            Market updates and new listings, straight to your inbox.
+          </p>
+        </div>
+        <NewsletterForm />
+      </div>
+
       <div className={`container ${styles.top}`}>
         <div className={styles.brandCol}>
           <p className={styles.wordmark}>{realtor.fullName}</p>
@@ -61,7 +72,10 @@ export default function Footer() {
         <div className={styles.bottom}>
           <p className={styles.disclosure}>
             {realtor.licensedName}, {realtor.title} — CA DRE# {realtor.dreLicenseNumber}.{" "}
-            {realtor.brokerage.name}, Responsible Broker {realtor.brokerage.responsibleBrokerName}
+            <a href={realtor.brokerage.url} target="_blank" rel="noopener noreferrer">
+              {realtor.brokerage.name}
+            </a>
+            , Responsible Broker {realtor.brokerage.responsibleBrokerName}
             , CA DRE# {realtor.brokerage.brokerDreLicenseNumber}. {realtor.brokerage.address}.{" "}
             Equal Housing Opportunity. All information deemed reliable but not guaranteed and
             should be independently verified. License and brokerage details on this site are

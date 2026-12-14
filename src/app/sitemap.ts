@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
 import { demoProperties } from "@/data/properties";
 import { demoTransactions } from "@/data/transactions";
+import { demoBlogPosts } from "@/data/blog";
 
 const staticRoutes = [
   "",
@@ -11,6 +12,7 @@ const staticRoutes = [
   "/properties",
   "/transactions",
   "/testimonials",
+  "/blog",
   "/faq",
   "/contact",
   "/privacy-policy",
@@ -36,5 +38,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  return [...staticEntries, ...propertyEntries, ...transactionEntries];
+  const blogEntries = demoBlogPosts.map((post) => ({
+    url: `${site.url}/blog/${post.slug}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.5,
+  }));
+
+  return [...staticEntries, ...propertyEntries, ...transactionEntries, ...blogEntries];
 }

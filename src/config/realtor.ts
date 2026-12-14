@@ -28,35 +28,46 @@ export const realtor = {
     longForm: [
       "Payal got her start in real estate after years of watching friends and family navigate the home-buying process without a clear guide at their side. That experience shaped a simple goal: make every client feel informed, prepared, and confident at every step.",
       "Her approach blends careful market research with genuine listening — understanding not just what a client is searching for, but why, so the properties and strategies she brings to the table actually fit their life.",
-      "Today, Payal works with buyers and sellers across the greater Los Angeles area, drawing on local market knowledge and a hands-on style to help clients make confident, well-informed decisions.",
+      "Today, Payal works with buyers and sellers across the greater Bay Area, drawing on local market knowledge and a hands-on style to help clients make confident, well-informed decisions.",
     ],
   },
 
   yearsExperience: 9 as number | null,
 
   brokerage: {
-    name: "Golden State Realty Group",
-    responsibleBrokerName: "[EDIT ME] Responsible Broker Licensed Name",
-    brokerDreLicenseNumber: "[EDIT ME: 8-digit CA DRE #]",
-    address: "450 Colorado Blvd, Suite 200, Pasadena, CA 91101",
-    phone: "(555) 010-3045",
+    name: "Alliance Bay Realty",
+    url: "https://cshahrealty.com/",
+    responsibleBrokerName: "Chintan Shah",
+    brokerDreLicenseNumber: "[EDIT ME: 8-digit CA DRE # — not shown on cshahrealty.com]",
+    address: "[EDIT ME: Alliance Bay Realty office address]",
+    phone: "[EDIT ME: Alliance Bay Realty phone]",
   },
 
   serviceCities: [
     {
-      name: "Pasadena",
-      slug: "pasadena",
-      description: "A longtime home base — historic neighborhoods, strong schools, and a steady, competitive market.",
+      name: "Santa Clara",
+      slug: "santa-clara",
+      description: "A tech-hub market with strong demand for single-family homes and townhomes near major employers.",
     },
     {
-      name: "Santa Monica",
-      slug: "santa-monica",
-      description: "Coastal living with some of the region's most sought-after condos and single-family homes.",
+      name: "Los Altos",
+      slug: "los-altos",
+      description: "One of the Bay Area's most competitive markets — top-rated schools and sought-after single-family homes.",
     },
     {
-      name: "Glendale",
-      slug: "glendale",
-      description: "A growing market with great value for families and first-time buyers moving up from condos.",
+      name: "Fremont",
+      slug: "fremont",
+      description: "A growing market with strong value across single-family homes, townhomes, and condos for families and first-time buyers.",
+    },
+    {
+      name: "Pleasanton",
+      slug: "pleasanton",
+      description: "A steady suburban market known for family-friendly neighborhoods and highly rated schools.",
+    },
+    {
+      name: "San Jose (Evergreen)",
+      slug: "san-jose-evergreen",
+      description: "A well-established South Bay neighborhood with a mix of single-family homes and townhomes.",
     },
   ] as ServiceCity[],
 

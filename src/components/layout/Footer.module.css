@@ -4,6 +4,32 @@
   margin-top: var(--space-10);
 }
 
+.newsletterBar {
+  padding-block: var(--space-7);
+  border-bottom: 1px solid rgba(245, 242, 236, 0.15);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.newsletterCopy {
+  max-width: 44ch;
+}
+
+.newsletterHeading {
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  color: var(--color-secondary);
+}
+
+.newsletterSupporting {
+  margin-top: var(--space-2);
+  font-size: var(--fs-sm);
+  color: #b7b5ac;
+}
+
 .top {
   display: grid;
   gap: var(--space-7);
@@ -78,6 +104,15 @@
   line-height: var(--lh-normal);
   color: #9b9a92;
   max-width: 80ch;
+}
+
+.disclosure a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.disclosure a:hover {
+  color: var(--color-accent);
 }
 
 .bottomRow {

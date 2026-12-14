@@ -2,6 +2,7 @@ import { realtor } from "@/config/realtor";
 import { site } from "@/config/site";
 import type { Property } from "@/data/properties/types";
 import type { Transaction } from "@/data/transactions/types";
+import type { BlogPost } from "@/data/blog/types";
 
 export function buildRealEstateAgentSchema() {
   return {
@@ -79,5 +80,29 @@ export function buildPropertyBreadcrumb(property: Property) {
     { name: "Home", path: "/" },
     { name: "Properties", path: "/properties" },
     { name: property.addressLine, path: `/properties/${property.slug}` },
+  ]);
+}
+
+export function buildBlogPostSchema(post: BlogPost) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    url: `${site.url}/blog/${post.slug}`,
+    image: `${site.url}${post.coverImage}`,
+    datePublished: post.publishedAt,
+    author: {
+      "@type": "Person",
+      name: post.author,
+    },
+  };
+}
+
+export function buildBlogPostBreadcrumb(post: BlogPost) {
+  return buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+    { name: post.title, path: `/blog/${post.slug}` },
   ]);
 }
